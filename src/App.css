@@ -1,0 +1,161 @@
+
+/* MoneyMate - Global Styles */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  background: #10101b;
+  color: #f5f3ff;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Smooth scrolling */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Selection */
+
+::selection {
+  background: #895cf5;
+  color: white;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #10101b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #55417d;
+  border-radius: 10px;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 850px) {
+  .main {
+    padding: 24px 18px;
+  }
+
+  .sidebar {
+    width: 190px;
+  }
+}
+
+@media (max-width: 600px) {
+  .app {
+    display: block;
+    padding-bottom: 75px;
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  .main {
+    width: 100%;
+    padding: 20px 14px;
+  }
+
+  .summary {
+    grid-template-columns: 1fr;
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mobile-nav {
+    display: flex;
+  }
+
+  .topbar {
+    gap: 8px;
+  }
+
+  .welcome h1 {
+    font-size: 21px;
+  }
+
+  .card h2 {
+    font-size: 23px;
+  }
+}
+
+/* Button Hover */
+
+.primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 18px #895cf544;
+}
+
+/* Transaction Hover */
+
+.transaction:hover {
+  background: #242138;
+}
+
+/* Input Focus */
+
+input:focus,
+select:focus {
+  outline: 1px solid #a17aff;
+}
+
+/* Modal Animation */
+
+.modal-bg {
+  animation: fadeIn 0.2s ease;
+}
+
+.modal {
+  animation: slideUp 0.25s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(15px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+

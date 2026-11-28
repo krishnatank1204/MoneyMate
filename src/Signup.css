@@ -1,0 +1,126 @@
+.signup-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  background: #100d20;
+  font-family: Arial, sans-serif;
+}
+
+.signup-card {
+  width: 100%;
+  max-width: 430px;
+  padding: 35px;
+  background: #1c1830;
+  border: 1px solid #342b50;
+  border-radius: 20px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.35);
+}
+
+.signup-logo {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 18px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #8b5cf6, #6d28d9);
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.signup-card h1 {
+  text-align: center;
+  color: white;
+  font-size: 27px;
+  margin: 0;
+}
+
+.signup-card h1 span {
+  color: #a78bfa;
+}
+
+.signup-subtitle {
+  text-align: center;
+  color: #aaa3bd;
+  font-size: 13px;
+  margin: 10px 0 25px;
+}
+
+.signup-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.signup-card label {
+  color: #ddd7ed;
+  font-size: 13px;
+  margin: 12px 0 8px;
+}
+
+.signup-card input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid #403653;
+  border-radius: 9px;
+  outline: none;
+  background: #120f20;
+  color: white;
+  font-size: 14px;
+}
+
+.signup-card input:focus {
+  border-color: #9b78f5;
+}
+
+.signup-card input::placeholder {
+  color: #777087;
+}
+
+.signup-button {
+  margin-top: 25px;
+  padding: 14px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #8b5cf6, #6d28d9);
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.signup-button:hover {
+  opacity: 0.9;
+}
+
+.signup-text {
+  text-align: center;
+  color: #aaa3bd;
+  font-size: 13px;
+  margin-top: 22px;
+}
+
+.signup-text button {
+  border: none;
+  background: none;
+  color: #a78bfa;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.signup-footer {
+  text-align: center;
+  color: #777087;
+  font-size: 11px;
+  margin-top: 25px;
+}
+
+@media (max-width: 480px) {
+  .signup-card {
+    padding: 25px 20px;
+  }
+}
